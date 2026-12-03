@@ -116,7 +116,11 @@ Solo Administrador accede a Equipo. Puede crear cuentas de Personal de bibliotec
 
 ## Alcance de la validación
 
-La compilación, las pruebas SQL y la revisión visual se han ejecutado en la computadora de desarrollo. La instalación y ejecución en otra computadora y la evaluación formal de utilidad con usuarios continúan pendientes. No se ha creado el tag `v0.1.0-beta` en este repositorio; su publicación requiere una decisión explícita del equipo. Las evidencias PF-002 están en [la ficha funcional](docs/pruebas-funcionales/PF-002/README.md).
+La compilación, las cinco pruebas SQL/HTTP y la revisión visual se han ejecutado en la computadora de desarrollo. El 2 de diciembre el responsable aportó capturas de instalación y ejecución en una segunda laptop: compilación, migración, acceso, préstamo, conservación tras reiniciar y devolución. No se ha documentado la ejecución de la suite automatizada en esa laptop.
+
+El responsable también comunicó una prueba informal con diez participantes anónimos y comentarios verbales. La observación sobre colores poco distinguibles se atendió con etiquetas y fondos más visibles. No se aplicó un cuestionario ni se inventaron métricas de satisfacción. El alcance y las limitaciones se describen en [prueba informal de uso](docs/evaluacion-uso/README.md).
+
+No se ha creado el tag `v0.1.0-beta` en este repositorio; su publicación requiere una decisión explícita del equipo. Las evidencias PF-002 están en [la ficha funcional](docs/pruebas-funcionales/PF-002/README.md).
 
 ## Demostración del flujo principal
 

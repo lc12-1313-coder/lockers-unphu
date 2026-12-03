@@ -13,7 +13,7 @@
 <dl class="resumen" aria-label="Disponibilidad del inventario">
     @foreach (var estado in estados)
     {
-        <div class="resumen-item">
+        <div class="resumen-item estado-@estado">
             <dt><span class="estado estado-@estado">@Formato.Estado(estado)</span></dt>
             <dd>@conteos.GetValueOrDefault(estado)</dd>
         </div>
@@ -54,7 +54,7 @@
         <ul class="inventario">
             @foreach (var locker in Model.Lockers)
             {
-                <li class="casillero">
+                <li class="casillero estado-@locker.Estado">
                     <div class="casillero-numero"><span>Locker</span> <strong class="dato">@locker.Numero.ToString("00")</strong></div>
                     <span class="estado estado-@locker.Estado">@Formato.Estado(locker.Estado)</span>
                     @if (admin && locker.Estado != EstadoLocker.Ocupado)
