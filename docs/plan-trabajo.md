@@ -39,6 +39,8 @@ La evidencia y el alcance exacto de esta comprobación se registran en [verifica
 
 ## Revisión e integración
 
+Actualización del 2 de diciembre: la instalación y el recorrido funcional en la segunda laptop se comprobaron mediante capturas aportadas por el responsable. También se comunicó una prueba informal con diez participantes anónimos; la observación sobre colores de estados originó una mejora visual. Esta actualización no convierte los comentarios verbales en una encuesta formal ni atribuye a la laptop pruebas automatizadas no ejecutadas allí. Véase [registro de uso y mejora](evaluacion-uso/README.md). Los pendientes descritos para el viernes 27 corresponden al estado histórico de esa fecha.
+
 1. El responsable trabaja en una rama por tarea y registra commits al completar cambios comprobables.
 2. El pull request describe procedencia, cambios, pruebas ejecutadas y limitaciones.
 3. Otro integrante revisa el código y comprueba el resultado desde su cuenta.
