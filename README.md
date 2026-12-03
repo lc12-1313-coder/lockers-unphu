@@ -2,6 +2,10 @@
 
 Proyecto académico de gestión de lockers para la Biblioteca UNPHU, Santo Domingo.
 
+## Versión de entrega
+
+La entrega académica se identifica con **v0.1.0-beta**. El tag conserva la revisión exacta del código y su documentación. La [publicación de la beta](https://github.com/lc12-1313-coder/lockers-unphu/releases/tag/v0.1.0-beta) contiene las notas de entrega y permite descargar sus fuentes. El [registro de cierre](docs/cierre-beta.md) describe las comprobaciones y sus límites. Esta publicación no aloja una instancia ejecutable de la aplicación; para utilizarla se siguen las instrucciones locales de este README.
+
 ## Estado actual
 
 La beta usa SQL Server, una migración de Entity Framework Core, ASP.NET Core Identity y tres roles. Permite iniciar sesión, consultar el rol propio, cambiar contraseña y cerrar sesión.
@@ -120,7 +124,7 @@ La compilación, las cinco pruebas SQL/HTTP y la revisión visual se han ejecuta
 
 El responsable también comunicó una prueba informal con diez participantes anónimos y comentarios verbales. La observación sobre colores poco distinguibles se atendió con etiquetas y fondos más visibles. No se aplicó un cuestionario ni se inventaron métricas de satisfacción. El alcance y las limitaciones se describen en [prueba informal de uso](docs/evaluacion-uso/README.md).
 
-No se ha creado el tag `v0.1.0-beta` en este repositorio; su publicación requiere una decisión explícita del equipo. Las evidencias PF-002 están en [la ficha funcional](docs/pruebas-funcionales/PF-002/README.md).
+La entrega `v0.1.0-beta` se fija después de la comprobación final de compilación, cinco pruebas sin omisiones y correspondencia del modelo con la migración. Los documentos previos que indicaban el tag pendiente describen su estado histórico. Las evidencias PF-002 están en [la ficha funcional](docs/pruebas-funcionales/PF-002/README.md).
 
 ## Demostración del flujo principal
 

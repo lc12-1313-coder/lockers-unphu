@@ -37,7 +37,7 @@ Capturas auténticas de la aplicación con datos ficticios, guardadas sin retoqu
 - [Inventario en escritorio](capturas/estados-escritorio.jpg).
 - [Inventario en móvil](capturas/estados-movil.jpg).
 
-La mejora está verificada técnicamente. Todavía no se ha registrado la opinión de los diez participantes sobre esta nueva presentación; no se atribuye aceptación posterior sin volver a consultarlos.
+La mejora está verificada técnicamente. Posteriormente, el responsable comunicó que la participante que había señalado la dificultad confirmó verbalmente que los nuevos colores permitían distinguir de inmediato Disponible, Ocupado y Fuera de servicio, sin necesitar leer las etiquetas. Esta confirmación corresponde a una participante anónima; no se extiende a las otras nueve personas ni se presenta como una encuesta. Las etiquetas de texto se conservan como apoyo adicional.
 
 ## Instalación en el segundo equipo
 
